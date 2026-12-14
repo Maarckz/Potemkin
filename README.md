@@ -32,14 +32,19 @@ Ele escuta em milhares de portas não utilizadas do seu servidor. Quando um atac
 
 A forma recomendada e mais limpa de gerenciar o ciclo de vida do Potemkin no seu host é gerando o pacote `.deb`.
 
-1. Compile o pacote Debian:
+1. Baixar o Potemkin
+```bash
+git clone https://github.com/Maarckz/Potemkin
+```
+
+2. Compile o pacote Debian:
 ```bash
 bash build_deb.sh
 ```
 
-2. Instale usando o gerenciador de pacotes nativo:
+3. Instale usando o gerenciador de pacotes nativo:
 ```bash
-sudo apt install ./build_deb/potemkin_3.0.0-1_all.deb
+sudo dpkg -i potemkin_3.0.1_all.deb
 ```
 
 A instalação do pacote garante que o sistema implemente as seguintes diretrizes de segurança de forma automática:
